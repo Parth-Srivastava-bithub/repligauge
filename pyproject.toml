@@ -1,0 +1,40 @@
+# This file defines the project's metadata and dependencies.
+# It is used by modern Python packaging tools like pip and setuptools.
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "repligauge"
+version = "0.1.0"
+description = "A Python class to compare the quality of synthetic vs. real data."
+readme = "README.md"  # You would create this file to describe your project
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [
+    { name = "Your Name", email = "your@email.com" }
+]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+
+# Project dependencies are listed here
+# These were taken from the imports in data_comparator.py
+dependencies = [
+    "pandas",
+    "numpy",
+    "matplotlib",
+    "seaborn",
+    "scipy",
+    "scikit-learn"
+]
+
+[project.urls]
+Homepage = "https://github.com/your-username/repligauge" # Example URL
